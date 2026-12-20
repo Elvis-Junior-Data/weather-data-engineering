@@ -140,16 +140,6 @@ weather-data-engineering/
 ├── dags/
 │   └── weather_pipeline_dag.py
 │
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── logs/
-│
-├── plugins/
-│
-├── reports/
-│
 ├── sql/
 │   ├── schema.sql
 │   └── analytics.sql
