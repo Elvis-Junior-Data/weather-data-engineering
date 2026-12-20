@@ -1,0 +1,39 @@
+
+# Environnements virtuels
+.venv/
+env/
+venv/
+
+# Variables sensibles
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Données générées
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Rapports de tests générés
+reports/*
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Fichiers système
+.DS_Store
+Thumbs.db
